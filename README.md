@@ -1,4 +1,4 @@
-I didnt know the link i used for the deco my tree was ai users, I do NOT support ai. I will keep it up so i can see the messages when it is christmas day but please use this link to sign my tree if you want to resign (or youre firstly signing it) 
+I didnt know the link i used for the deco my tree people who use ai, I do NOT support ai. I will keep it up so i can see the messages when it is christmas day but please use this link to sign my tree if you want to resign (or youre firstly signing it) 
 https://colormytree.me/2026/01M96KGJ8R4JM3YVHZAPH7MR02
 
   - ★-  (This account is for Ponytown only!) I am typically offtab or afk most of the time. W2I!
